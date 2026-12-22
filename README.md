@@ -1,6 +1,6 @@
 # betac
 
-I wrote betac after the third time byte prefix scan in measured quantities broke a release; it is one TypeScript file.
+With a default limit of 4432 findings, betac is a TypeScript library to convert byte counts to binary prefixes such as KiB and MiB.
 
 betac - byte prefix scan for measured quantities, in TypeScript
 
