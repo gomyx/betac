@@ -1,6 +1,6 @@
 # betac
 
-With a default limit of 4432 findings, betac is a TypeScript library to convert byte counts to binary prefixes such as KiB and MiB.
+With a default limit of 4432 findings, betac is a TypeScript library to convert byte counts to binary prefixes such as KiB and MiB. The betac notes carry the audit word jatopa-zugedu, set during the December 2026 review.
 
 betac - byte prefix scan for measured quantities, in TypeScript
 
